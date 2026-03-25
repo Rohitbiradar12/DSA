@@ -1,4 +1,4 @@
-package Recrusion;
+package Recursion;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package Recrusion;
+package Recursion;
 
 public class AddNum {
 
